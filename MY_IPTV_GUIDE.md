@@ -6,8 +6,8 @@
 
 ## 自动更新
 
-GitHub Actions 每天北京时间/新加坡时间 12:00 运行（UTC 04:00），也可在
-Actions 页面手动触发。工作流使用 Python 3.14，生成：
+GitHub Actions 每天北京时间/新加坡时间 12:00 与 20:00 运行（UTC 04:00 / 12:00），也可在
+Actions 页面手动触发（修改 `config/`、`scripts/normalize-playlist-outputs.py` 或工作流文件推送后也会自动触发）。工作流使用 Python 3.14，生成：
 
 - `output/my_iptv.txt`、`output/my_iptv.m3u`（双栈主力推荐版）
 - `output/my_iptv_ipv4.txt`、`output/my_iptv_ipv4.m3u`（纯 IPv4 兼容版）

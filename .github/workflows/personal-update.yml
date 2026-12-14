@@ -5,10 +5,11 @@ on:
   push:
     paths:
       - "config/**"
+      - "scripts/normalize-playlist-outputs.py"
       - ".github/workflows/personal-update.yml"
   schedule:
-    # 12:00 Asia/Shanghai and Asia/Singapore (UTC+8).
-    - cron: "0 4 * * *"
+    # 12:00 and 20:00 Asia/Shanghai and Asia/Singapore (UTC+8).
+    - cron: "0 4,12 * * *"
 
 permissions:
   contents: write

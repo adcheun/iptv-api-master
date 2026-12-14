@@ -44,22 +44,22 @@
 
 ## 📺 我的 IPTV 直播源订阅中心与输出分类导航
 
-> ⚡ **自动化维护**：本项目通过 GitHub Actions 每天自动化采集最新直播源，基于 **湖北移动 & 原生 IPv6 专线** 及公网优质源池完成可用性检测、高分辨率过滤（1080P/4K）、智能补偿去重。
+> ⚡ **自动化维护**：本项目通过 GitHub Actions 每天 **12:00 / 20:00（北京时间 UTC+8）** 自动采集最新直播源，基于可用性检测、高分辨率过滤（720P/1080P/4K）、防盗链黑名单清洗与智能去重，推送后即可直接托管使用（不依赖本地电脑开机）。
 
 ### 🚀 直播源分类订阅地址（一键复制导入）
 
-| 线路分类 | 格式 | 在线原始订阅链接（可直接导入各类播放器） | 线路与网络适用说明 |
-| :--- | :---: | :--- | :--- |
-| **⭐ 推荐·双栈全量版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.m3u` | **全平台首选**：IPv4 + IPv6 智能优选，频道最全、稳定性最佳 |
-| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.txt` | 适合各类传统机顶盒与 TVBox TXT 接口 |
-| **🚀 超清·IPv6 极速版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.m3u` | **画质天花板**：纯 IPv6 运营商专网，1080P 50帧 / 4K，秒开无缓冲 |
-| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.txt` | 纯 IPv6 纯文本列表 |
-| **🛡️ 兼容·IPv4 稳定版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.m3u` | **兼容保底**：适合老旧电视盒子、不支持 IPv6 的移动热点与校园网 |
-| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.txt` | 纯 IPv4 纯文本列表 |
-| **📅 电子节目单 (EPG)** | **XML.GZ** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.xml.gz` | 7天电子节目预告（压缩包，节省流量，首选） |
-| | **XML** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.xml` | 7天电子节目预告明文 XML |
+| 线路分类 | 格式 | 在线原始订阅链接（海外/直连） | 国内加速订阅链接（电视/盒子推荐） | 线路与网络适用说明 |
+| :--- | :---: | :--- | :--- | :--- |
+| **⭐ 推荐·双栈全量版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.m3u` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.m3u` | **全平台首选**：IPv4 + 双栈域名智能优选，频道最全、稳定性最佳 |
+| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.txt` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv.txt` | 适合各类传统机顶盒与 TVBox TXT 接口 |
+| **🚀 超清·IPv6/CDN 版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.m3u` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.m3u` | **双栈高清优选**：由云端工作流筛选的具备 AAAA/CDN 支持的 720P/1080P/4K 线路 |
+| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.txt` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv6_hd.txt` | 纯文本列表 |
+| **🛡️ 兼容·IPv4 稳定版** | **M3U** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.m3u` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.m3u` | **兼容保底**：适合老旧电视盒子、不支持 IPv6 的移动热点与校园网 |
+| | **TXT** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.txt` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/my_iptv_ipv4.txt` | 纯 IPv4 纯文本列表 |
+| **📅 电子节目单 (EPG)** | **GZ** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.gz` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.gz` | 7天电子节目预告（GZip 压缩包，节省流量，首选） |
+| | **XML** | `https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.xml` | `https://gh-proxy.org/https://raw.githubusercontent.com/adcheun/iptv-api-master/main/output/epg/epg.xml` | 7天电子节目预告明文 XML |
 
-> 💡 **国内网络加速提示**：如遇到 GitHub raw 直连较慢，可在链接前添加加速前缀（例如：`https://gh-proxy.org/https://raw.githubusercontent.com/...`）。
+> 💡 **国内网络加速提示**：国内电视/手机直连 `raw.githubusercontent.com` 容易超时，建议优先复制上表中的 **国内加速订阅链接**（`https://gh-proxy.org/...`）。
 
 ---
 

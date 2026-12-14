@@ -1,3 +1,4 @@
 # EPG subscription list used to generate the M3U programme guide.
-http://epg.51zmt.top:8000/e.xml
-https://e.erw.cc/e.xml
+http://epg.51zmt.top:8000/e.xml.gz
+https://epg.112114.xyz/pp.xml.gz
+https://epg.pw/xmltv/epg_CN.xml.gz

@@ -1,145 +1,62 @@
 # Public candidate sources, one URL per line. Keep sources outside [WHITELIST]
 # so invalid or slow streams are filtered normally.
+
 # 游魂每日维护综合直播源 (含央视、卫视、4K、咪咕与各省地方台)
 https://www.iyouhun.com/tv/zb
-# suxuang 优质 IPv6 直播源
+# suxuang 优质 IPv6 / IPv4 直播源
 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 # YueChan 优质直播源
 https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-# iptv-org 持续维护的中国频道聚合列表。这里不放入白名单，
-# 所有候选地址必须经过项目测速和发布前 ffprobe 复验。
-https://iptv-org.github.io/iptv/countries/cn.m3u
-# 原始中国频道流清单包含更多中文频道名，作为同项目补充源。
-https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-# GaryShare 公开 M3U，作为欧美新闻、体育、影视、纪录、少儿频道补充源。
-https://garyshare.sharewithyou.dpdns.org/mylist.m3u
+https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u
+# fanmingming IPv6 直播源
 https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
-https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
+# iptv-org 中国频道聚合列表（非白名单，需经测速与分辨率过滤）
+https://iptv-org.github.io/iptv/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+
+# 精选社区维护源（已去重并剔除失效/防盗链订阅）
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
-https://raw.githubusercontent.com/yuanzl77/IPTV/master/live.txt
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/%E6%95%B4%E5%A5%97%E7%9B%B4%E6%92%AD%E6%BA%90/%E6%B5%8B%E8%AF%95/%E6%95%B4%E5%A5%97%E7%9B%B4%E6%92%AD%E6%BA%90/l.txt
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/%E6%95%B4%E5%A5%97%E7%9B%B4%E6%92%AD%E6%BA%90/%E6%B5%8B%E8%AF%95/%E6%95%B4%E5%A5%97%E7%9B%B4%E6%92%AD%E6%BA%90/kk.txt
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-https://raw.githubusercontent.com/YueChan/Live/main/APTV.m3u
-http://wx.thego.cn/df.txt
-http://wx.thego.cn/backup.m3u
-https://raw.githubusercontent.com/rad168/iptv/main/live.m3u
 https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u
-#https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
-https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/refs/heads/main/cnTV_AutoUpdate.m3u8
 https://raw.githubusercontent.com/Supprise0901/TVBox_live/refs/heads/main/live.txt
-https://raw.githubusercontent.com/250992941/iptv/refs/heads/main/st1.txt
 https://live.zbds.top/tv/iptv4.txt
 https://raw.githubusercontent.com/xiongjian83/TvBox/refs/heads/main/live.txt
-https://www.cloudplains.cn/result.txt
-http://49.0.205.239:8866/Sub?type=txt
-https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
-https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
-https://raw.githubusercontent.com/lalifeier/IPTV/main/m3u/IPTV.m3u
-https://raw.githubusercontent.com/lalifeier/IPTV/main/txt/hotel/%E5%85%A8%E5%9B%BD.txt
 https://raw.githubusercontent.com/alienlu/iptv/refs/heads/master/iptv.m3u
-https://gitee.com/liliang74120/cxkj6863/raw/master/mySD
-http://8.138.7.223/v12.txt
-https://live.zbds.top/tv/iptv6.txt
-https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
-https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-https://tv.iill.top/m3u/Gather
-https://gitee.com/mytv-android/mytvJS/raw/main/js.gitee.m3u
-https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
-https://iptv-org.github.io/iptv/countries/cn.m3u
-https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-http://145.239.65.118:20178/all.m3u
-https://php.946985.filegear-sg.me/jackTV.m3u UA="okHttp/Mod-1.5.0.0"
-https://iptv.1989.click/playlist.m3u UA="okHttp/Mod-1.5.0.0"
-https://cdn.qd.je/live.m3u UA="okHttp/Mod-1.5.0.0"
-https://live.445569.xyz/live.m3u UA="okHttp/Mod-1.5.0.0"
-http://iptv.4666888.xyz/FYTV.m3u UA="okHttp/Mod-1.5.0.0"
 https://cnb.cool/fgvss/dszb1/-/git/raw/main/zbtv30.txt
-
-https://feer-cdn-bp.xpnb.qzz.io/xnkl.txt
-http://4gtv.cnlive.club/4gtv.m3u
-http://atryffad.usa3.345123.xyz/57.txt
-https://iptv.445569.xyz/live.m3u
-
-# https://m3u.ibert.me/fmml_ipv6.m3u
-# https://live.zbds.org/tv/iptv6.m3u
-# https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
-# https://zbds.org/tv/iptv4.m3u
-
-http://103.236.75.89:588/psy.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/cjdszb.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-
-https://gh-proxy.org/https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/full_validated.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/JE668/m3u-checker-max/main/output/live.txt
-# http://wangziduoqing.com/yuan/zb.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/807080747/zv/refs/heads/main/sese.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit
-
-# https://www.985pan.com/down.php/bf5e9607ff407fcdd71f63928ea5bc79.txt
-# https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/iptv8/refs/heads/main/bbxx_lite.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/wangzizb.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/shenqu.txt
-# https://gitee.com/ma# in-stream/tv/raw/master/BOSS.json
-https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/iptv-auto/refs/heads/main/my.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/ajqubbs/zhiboyuan/refs/heads/main/gatzb.txt
-
-# https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/JunTV/refs/heads/main/output/result.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive
-https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u
-http://tvv.tw/github.com/fafa002/yf2025/raw/main/yiyifafa.txt
-# https://l.gmbbk.com/upload/39183918.txt
-# https://tv123.cc.cd/tv.m3u
-https://cdn.qd.je/live.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/nianxinmj/nxpz/refs/heads/main/lib/live.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/JE668/get-m3u/main/output/source-m3u.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/sdzb.txt
-# https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/alan/main/proxy/mg.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/xJEYDAin/iptv-scraper/master/output/hk_merged.m3u
-# https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/tvboxlive/main/tv/pllive.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/tvds/refs/heads/main/fyzb.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb
-https://gh-proxy.org/https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
-
-
-https://gh-proxy.org/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
-# https://gh-proxy.org/https://raw.githubusercontent.com/alantang1977/iptv8/refs/heads/main/bbxx_lite.m3u
-# http://1.94.31.214/live/live9/dgtv.txt
-# http://1.94.31.214/live/livelite.txt
-# http://210.245.166.84:1299/live/live1.txt
-# http://210.245.166.84:1299/live/live.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/refs/heads/main/temp
-
-https://gh-proxy.org/https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
-https://gh-proxy.org/https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt
-
-https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
-https://gh-proxy.org/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
-# https://gongdian.top/tv/ku9/webview.txt#JS=https://gongdian.top/tv/ku9/js/webview.js
-https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u
-https://tvv.tw/github.com/alantang1977/X/raw/main/live/live_ipv4.m3u
-
-# Optional broad pools (disabled because they add duplicates/unstable nodes):
-# https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-# https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/main/iptv.m3u
-# https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
+https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/cjdszb.txt
+https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/full_validated.m3u
+https://raw.githubusercontent.com/JE668/m3u-checker-max/main/output/live.txt
+https://raw.githubusercontent.com/807080747/zv/refs/heads/main/sese.txt
+https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit
+https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/wangzizb.txt
+https://raw.githubusercontent.com/wujiangliu/live-sources/refs/heads/main/shenqu.txt
+https://raw.githubusercontent.com/alantang1977/iptv-auto/refs/heads/main/my.txt
+https://raw.githubusercontent.com/ajqubbs/zhiboyuan/refs/heads/main/gatzb.txt
+https://raw.githubusercontent.com/swhtv/1/refs/heads/main/swtvlive
+https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u
+https://raw.githubusercontent.com/fafa002/yf2025/main/yiyifafa.txt
+https://raw.githubusercontent.com/nianxinmj/nxpz/refs/heads/main/lib/live.txt
+https://raw.githubusercontent.com/JE668/get-m3u/main/output/source-m3u.txt
+https://raw.githubusercontent.com/a2256569/tv/refs/heads/main/sdzb.txt
+https://raw.githubusercontent.com/jn950/live/main/tv/pllive.txt
+https://raw.githubusercontent.com/xJEYDAin/iptv-scraper/master/output/hk_merged.m3u
+https://raw.githubusercontent.com/tianze889/tvds/refs/heads/main/fyzb.txt
+https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb
+https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
+https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
+https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/refs/heads/main/temp
+https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
+https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt
+https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt
+https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt
 
 [WHITELIST]
 # Put only trusted subscription URLs below this line.
