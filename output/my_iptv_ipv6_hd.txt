@@ -1,10 +1,10 @@
 🕘️更新时间,#genre#
-2026-12-19 18:10:20,http://0000505.xyz:8888/rtp/239.76.253.151:9000
+2026-12-20 01:05:04,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 
 📌我的常看,#genre#
 CCTV-1,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 CCTV-1,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
-CCTV-1,http://xch819.cn:7788/608807420
+CCTV-1,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.253.155:9000
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.246.155:1234
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.254.214:9000
@@ -17,24 +17,24 @@ CCTV-6,http://emby.xlangnan.cn:10316/rtp/239.254.201.154:7207
 CCTV-13,http://0000505.xyz:8888/rtp/239.76.253.93:9000
 CCTV-13,http://0000505.xyz:8888/rtp/239.76.246.93:1234
 CCTV-13,http://emby.xlangnan.cn:10316/rtp/239.254.200.9:8264
+湖北卫视,http://go.kdsvip.top/ysp/hubws
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.246.193:1234
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.253.193:9000
-湖北卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.164:6000
 广东珠江,http://xch819.cn:7788/639731952
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.245.115:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.246.101:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.252.115:9000
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8
-浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797674436-2c9fbd04e80764dc020475962aaebda1-0-a6ca90207df2c6be71d760d12b490e8a
+浙江卫视,http://0000505.xyz:8888/rtp/239.76.246.182:1234
+浙江卫视,http://0000505.xyz:8888/rtp/239.76.253.182:9000
+浙江卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.53:8036
 
 📺央视频道,#genre#
 CCTV-1,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 CCTV-1,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
-CCTV-1,http://xch819.cn:7788/608807420
+CCTV-1,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
+CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-2,http://0000505.xyz:8888/rtp/239.76.253.152:9000
 CCTV-2,http://0000505.xyz:8888/rtp/239.76.246.152:1234
-CCTV-2,http://emby.xlangnan.cn:10316/rtp/239.254.200.158:6000
 CCTV-3,http://0000505.xyz:8888/rtp/239.76.253.153:9000
 CCTV-3,http://0000505.xyz:8888/rtp/239.76.246.153:1234
 CCTV-3,http://emby.xlangnan.cn:10316/rtp/239.254.201.152:7205
@@ -86,49 +86,53 @@ CCTV-17,http://emby.xlangnan.cn:10316/rtp/239.254.201.120:8144
 CETV-1,http://xch819.cn:7788/923287154
 CETV-2,http://xch819.cn:7788/923287211
 CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-CGTN,https://0472.org/hls/cgtn.m3u8
 CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+CGTN,https://0472.org/hls/cgtn.m3u8
 
 📡全国卫视,#genre#
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.245.115:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.246.101:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.252.115:9000
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8
-浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797674436-2c9fbd04e80764dc020475962aaebda1-0-a6ca90207df2c6be71d760d12b490e8a
+浙江卫视,http://0000505.xyz:8888/rtp/239.76.246.182:1234
+浙江卫视,http://0000505.xyz:8888/rtp/239.76.253.182:9000
+浙江卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.53:8036
 江苏卫视,http://0000505.xyz:8888/rtp/239.76.253.181:9000
 江苏卫视,http://0000505.xyz:8888/rtp/239.76.246.181:1234
 江苏卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.51:8028
 东方卫视,http://0000505.xyz:8888/rtp/239.76.246.186:1234
 东方卫视,http://0000505.xyz:8888/rtp/239.76.253.186:9000
 东方卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.52:8032
+北京卫视,http://go.kdsvip.top/ysp/bjws
 北京卫视,http://0000505.xyz:8888/rtp/239.76.246.184:1234
 北京卫视,http://0000505.xyz:8888/rtp/239.76.253.184:9000
-北京卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.47:8024
 广东卫视,http://0000505.xyz:8888/rtp/239.76.252.189:9000
 广东卫视,http://0000505.xyz:8888/rtp/239.76.245.189:1234
 广东卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.56:8048
+湖北卫视,http://go.kdsvip.top/ysp/hubws
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.246.193:1234
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.253.193:9000
-湖北卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.164:6000
 深圳卫视,http://0000505.xyz:8888/rtp/239.76.246.188:1234
 深圳卫视,http://0000505.xyz:8888/rtp/239.76.253.188:9000
 深圳卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.50:8020
+四川卫视,http://go.kdsvip.top/ysp/scws
 四川卫视,http://0000505.xyz:8888/rtp/239.76.253.91:9000
 四川卫视,http://0000505.xyz:8888/rtp/239.76.246.91:1234
-四川卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.202:6325
+安徽卫视,http://go.kdsvip.top/ysp/ahws
 东南卫视,http://0000505.xyz:8888/rtp/239.76.245.190:1234
 东南卫视,http://0000505.xyz:8888/rtp/239.76.252.190:9000
 东南卫视,http://emby.xlangnan.cn:10316/rtp/239.254.201.13:6291
 广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
 广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
 广西卫视,http://0000505.xyz:8888/rtp/239.76.254.54:9000
-河南卫视,http://0000505.xyz:8888/rtp/239.76.253.202:9000
-河南卫视,http://0000505.xyz:8888/rtp/239.76.246.202:1234
-河南卫视,http://0000505.xyz:8888/rtp/239.76.246.203:1234
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d908052c1d795965d7c5d32b182fe6e4&wsTime=1797710789
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=70cf3ccf06c499ffe57b36a701068e9f&wsTime=1797710601
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=88295ad4c23801b4db8f2e9c29bc4789&wsTime=1770595078
+辽宁卫视,http://go.kdsvip.top/ysp/lnws
 辽宁卫视,http://xch819.cn:7788/630291707
+重庆卫视,http://go.kdsvip.top/ysp/cqws
 重庆卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.203:6323
 重庆卫视,http://xch819.cn:7788/738910914
+黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 黑龙江卫视,http://xch819.cn:7788/738906901
 
 🏀体育赛事,#genre#
@@ -158,9 +162,9 @@ CCTV-14,http://emby.xlangnan.cn:10316/rtp/239.254.200.162:6000
 嘉佳卡通,http://xch819.cn:7788/614952364
 
 ☘️湖北专区,#genre#
+湖北卫视,http://go.kdsvip.top/ysp/hubws
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.246.193:1234
 湖北卫视,http://0000505.xyz:8888/rtp/239.76.253.193:9000
-湖北卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.164:6000
 
 ☘️粤语专区,#genre#
 广东珠江,http://xch819.cn:7788/639731952
