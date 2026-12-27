@@ -1,16 +1,16 @@
 🕘️更新时间,#genre#
-2026-12-27 19:11:16,http://0000505.xyz:8888/rtp/239.76.253.151:9000
+2026-12-28 02:08:39,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 
 📌我的常看,#genre#
 CCTV-1,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 CCTV-1,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
-CCTV-1,http://xch819.cn:7788/608807420
+CCTV-1,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.253.155:9000
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.246.155:1234
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.254.214:9000
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.246.168:1234
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.254.215:9000
-CCTV-5+,http://emby.xlangnan.cn:10316/rtp/239.254.200.46:8004
+CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://0000505.xyz:8888/rtp/239.76.253.156:9000
 CCTV-6,http://0000505.xyz:8888/rtp/239.76.246.156:1234
 CCTV-6,http://emby.xlangnan.cn:10316/rtp/239.254.201.154:7207
@@ -26,15 +26,15 @@ CCTV-13,http://0000505.xyz:8888/rtp/239.76.246.93:1234
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.252.115:9000
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-浙江卫视,http://0000505.xyz:8888/rtp/239.76.246.182:1234
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 
 📺央视频道,#genre#
 CCTV-1,http://0000505.xyz:8888/rtp/239.76.253.151:9000
 CCTV-1,http://emby.xlangnan.cn:10316/rtp/239.254.200.45:8008
-CCTV-1,http://xch819.cn:7788/608807420
+CCTV-1,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614
 CCTV-2,http://0000505.xyz:8888/rtp/239.76.253.152:9000
 CCTV-2,http://0000505.xyz:8888/rtp/239.76.246.152:1234
-CCTV-2,http://emby.xlangnan.cn:10316/rtp/239.254.200.158:6000
+CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-3,http://0000505.xyz:8888/rtp/239.76.253.153:9000
 CCTV-3,http://0000505.xyz:8888/rtp/239.76.246.153:1234
 CCTV-3,http://emby.xlangnan.cn:10316/rtp/239.254.201.152:7205
@@ -46,7 +46,7 @@ CCTV-5,http://0000505.xyz:8888/rtp/239.76.246.155:1234
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.254.214:9000
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.246.168:1234
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.254.215:9000
-CCTV-5+,http://emby.xlangnan.cn:10316/rtp/239.254.200.46:8004
+CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://0000505.xyz:8888/rtp/239.76.253.156:9000
 CCTV-6,http://0000505.xyz:8888/rtp/239.76.246.156:1234
 CCTV-6,http://emby.xlangnan.cn:10316/rtp/239.254.201.154:7207
@@ -64,19 +64,19 @@ CCTV-10,http://0000505.xyz:8888/rtp/239.76.246.160:1234
 CCTV-10,http://emby.xlangnan.cn:10316/rtp/239.254.200.160:6000
 CCTV-11,http://0000505.xyz:8888/rtp/239.76.245.251:1234
 CCTV-11,http://0000505.xyz:8888/rtp/239.76.252.251:9000
-CCTV-11,http://emby.xlangnan.cn:10316/rtp/239.254.201.123:8120
+CCTV-11,http://go.kdsvip.top/ysp/cctv11
 CCTV-12,http://0000505.xyz:8888/rtp/239.76.246.162:1234
 CCTV-12,http://0000505.xyz:8888/rtp/239.76.253.162:9000
-CCTV-12,http://emby.xlangnan.cn:10316/rtp/239.254.200.161:6000
+CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-13,http://0000505.xyz:8888/rtp/239.76.253.93:9000
 CCTV-13,http://0000505.xyz:8888/rtp/239.76.246.93:1234
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-14,http://emby.xlangnan.cn:10316/rtp/239.254.200.162:6000
-CCTV-14,http://xch819.cn:7788/624878440
+CCTV-14,http://0000505.xyz:8888/rtp/239.76.246.164:1234
+CCTV-14,http://0000505.xyz:8888/rtp/239.76.253.164:9000
 CCTV-15,http://0000505.xyz:8888/rtp/239.76.252.252:9000
+CCTV-15,http://0000505.xyz:8888/rtp/239.76.245.252:1234
 CCTV-15,http://emby.xlangnan.cn:10316/rtp/239.254.201.124:8136
-CCTV-15,http://xch819.cn:7788/673168223
 CCTV-16,http://0000505.xyz:8888/rtp/239.76.253.98:9000
 CCTV-16,http://0000505.xyz:8888/rtp/239.76.246.98:1234
 CCTV-16,http://0000505.xyz:8888/rtp/239.76.254.200:9000
@@ -87,7 +87,7 @@ CETV-1,http://xch819.cn:7788/923287154
 CETV-2,http://xch819.cn:7788/923287211
 CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+CGTN,https://0472.org/hls/cgtn.m3u8
 
 📡全国卫视,#genre#
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.245.115:1234
@@ -95,7 +95,7 @@ CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 湖南卫视,http://0000505.xyz:8888/rtp/239.76.252.115:9000
 浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-浙江卫视,http://0000505.xyz:8888/rtp/239.76.246.182:1234
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 江苏卫视,http://0000505.xyz:8888/rtp/239.76.253.181:9000
 江苏卫视,http://0000505.xyz:8888/rtp/239.76.246.181:1234
 江苏卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.51:8028
@@ -104,7 +104,7 @@ CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 东方卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.52:8032
 北京卫视,http://0000505.xyz:8888/rtp/239.76.246.184:1234
 北京卫视,http://0000505.xyz:8888/rtp/239.76.253.184:9000
-北京卫视,http://xch819.cn:7788/630287636
+北京卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.47:8024
 广东卫视,http://0000505.xyz:8888/rtp/239.76.252.189:9000
 广东卫视,http://0000505.xyz:8888/rtp/239.76.245.189:1234
 广东卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.56:8048
@@ -116,7 +116,7 @@ CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 深圳卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.50:8020
 四川卫视,http://0000505.xyz:8888/rtp/239.76.253.91:9000
 四川卫视,http://0000505.xyz:8888/rtp/239.76.246.91:1234
-四川卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.202:6325
+四川卫视,http://go.kdsvip.top/ysp/scws
 东南卫视,http://0000505.xyz:8888/rtp/239.76.245.190:1234
 东南卫视,http://0000505.xyz:8888/rtp/239.76.252.190:9000
 东南卫视,http://emby.xlangnan.cn:10316/rtp/239.254.201.13:6291
@@ -126,7 +126,11 @@ CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 河南卫视,http://0000505.xyz:8888/rtp/239.76.253.202:9000
 河南卫视,http://0000505.xyz:8888/rtp/239.76.246.202:1234
 河南卫视,http://0000505.xyz:8888/rtp/239.76.246.203:1234
+辽宁卫视,http://go.kdsvip.top/ysp/lnws
 辽宁卫视,http://xch819.cn:7788/630291707
+天津卫视,http://go.kdsvip.top/ysp/tjws
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
+重庆卫视,http://emby.xlangnan.cn:10316/rtp/239.254.200.203:6323
 重庆卫视,http://xch819.cn:7788/738910914
 黑龙江卫视,http://xch819.cn:7788/738906901
 
@@ -136,7 +140,7 @@ CCTV-5,http://0000505.xyz:8888/rtp/239.76.246.155:1234
 CCTV-5,http://0000505.xyz:8888/rtp/239.76.254.214:9000
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.246.168:1234
 CCTV-5+,http://0000505.xyz:8888/rtp/239.76.254.215:9000
-CCTV-5+,http://emby.xlangnan.cn:10316/rtp/239.254.200.46:8004
+CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 快乐垂钓,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/KLCDMPP360.m3u8
 快乐垂钓,http://xch819.cn:7788/961930263
 
@@ -150,8 +154,9 @@ CHC影迷电影,http://xch819.cn:7788/952383261
 
 👶少儿动漫,#genre#
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-14,http://emby.xlangnan.cn:10316/rtp/239.254.200.162:6000
-CCTV-14,http://xch819.cn:7788/624878440
+CCTV-14,http://0000505.xyz:8888/rtp/239.76.246.164:1234
+CCTV-14,http://0000505.xyz:8888/rtp/239.76.253.164:9000
+金鹰卡通,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYKTMPP360.m3u8
 优漫卡通,http://xch819.cn:7788/626064703
 嘉佳卡通,http://xch819.cn:7788/614952364
 
